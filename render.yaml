@@ -1,9 +1,0 @@
-services:
-  - type: web
-    name: muhammad-fardan-portfolio
-    runtime: docker
-    plan: free
-    region: singapore
-    dockerfilePath: ./web-portfolio/Dockerfile
-    dockerContext: ./web-portfolio
-    autoDeployTrigger: commit

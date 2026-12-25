@@ -1,0 +1,6 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "buildCommand": "mkdir -p web-portfolio/static/assets && cp -R web-portfolio/assets/. web-portfolio/static/assets/",
+  "outputDirectory": "web-portfolio/static",
+  "framework": null
+}
