@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img">
+  <title>Customer relationship management dashboard preview</title>
+  <rect width="1200" height="900" fill="#deddd8"/>
+  <rect x="44" y="38" width="1112" height="824" rx="20" fill="#faf9f6" stroke="#171717" stroke-width="3"/>
+  <path d="M44 112h1112" stroke="#d8d7d2" stroke-width="2"/>
+  <circle cx="80" cy="76" r="8" fill="#171717"/>
+  <circle cx="108" cy="76" r="8" fill="#9a9993"/>
+  <circle cx="136" cy="76" r="8" fill="#d0cfca"/>
+  <rect x="190" y="58" width="710" height="36" rx="18" fill="#eeede9"/>
+  <text x="218" y="82" fill="#77766f" font-family="Arial, sans-serif" font-size="16">crm.local / dashboard</text>
+  <rect x="44" y="113" width="220" height="749" fill="#f1f0ec"/>
+  <path d="M264 113v749" stroke="#d8d7d2" stroke-width="2"/>
+  <rect x="76" y="150" width="36" height="36" rx="8" fill="#171717"/>
+  <path d="M85 160h18v16H85zm4 4h10m-10 4h7" fill="none" stroke="#faf9f6" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+  <text x="124" y="165" fill="#171717" font-family="Arial, sans-serif" font-size="17" font-weight="700">CRM SYSTEM</text>
+  <text x="80" y="242" fill="#77766f" font-family="Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="2">MAIN MENU</text>
+  <rect x="64" y="263" width="180" height="50" rx="8" fill="#171717"/>
+  <text x="94" y="294" fill="#faf9f6" font-family="Arial, sans-serif" font-size="16">Dashboard</text>
+  <text x="94" y="357" fill="#55544e" font-family="Arial, sans-serif" font-size="16">Customers</text>
+  <text x="94" y="407" fill="#55544e" font-family="Arial, sans-serif" font-size="16">Interactions</text>
+  <text x="94" y="457" fill="#55544e" font-family="Arial, sans-serif" font-size="16">Transactions</text>
+  <text x="94" y="507" fill="#55544e" font-family="Arial, sans-serif" font-size="16">Reports</text>
+  <path d="M78 548h166" stroke="#d8d7d2" stroke-width="2"/>
+  <text x="80" y="589" fill="#77766f" font-family="Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="2">WORKSPACE</text>
+  <text x="94" y="637" fill="#55544e" font-family="Arial, sans-serif" font-size="16">Settings</text>
+  <text x="308" y="166" fill="#77766f" font-family="Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="2">CUSTOMER RELATIONSHIP MANAGEMENT</text>
+  <text x="308" y="218" fill="#171717" font-family="Arial, sans-serif" font-size="38" font-weight="700">Customer overview</text>
+  <text x="308" y="249" fill="#77766f" font-family="Arial, sans-serif" font-size="16">Manage customer data and explore meaningful connections.</text>
+  <rect x="308" y="276" width="251" height="112" rx="9" fill="#fff" stroke="#d8d7d2" stroke-width="2"/>
+  <text x="330" y="309" fill="#77766f" font-family="Arial, sans-serif" font-size="13" letter-spacing="1">CUSTOMERS</text>
+  <text x="330" y="358" fill="#171717" font-family="Arial, sans-serif" font-size="30" font-weight="700">—</text>
+  <path d="M504 350v-14m14 14v-24m14 24v-34" stroke="#77766f" stroke-linecap="round" stroke-width="6"/>
+  <rect x="578" y="276" width="251" height="112" rx="9" fill="#fff" stroke="#d8d7d2" stroke-width="2"/>
+  <text x="600" y="309" fill="#77766f" font-family="Arial, sans-serif" font-size="13" letter-spacing="1">INTERACTIONS</text>
+  <text x="600" y="358" fill="#171717" font-family="Arial, sans-serif" font-size="30" font-weight="700">—</text>
+  <path d="M774 350v-25m14 25v-17m14 17v-34" stroke="#77766f" stroke-linecap="round" stroke-width="6"/>
+  <rect x="848" y="276" width="264" height="112" rx="9" fill="#fff" stroke="#d8d7d2" stroke-width="2"/>
+  <text x="870" y="309" fill="#77766f" font-family="Arial, sans-serif" font-size="13" letter-spacing="1">RELATIONSHIPS</text>
+  <text x="870" y="358" fill="#171717" font-family="Arial, sans-serif" font-size="30" font-weight="700">—</text>
+  <path d="m1050 335 17-13 17 13-17 13z" fill="none" stroke="#77766f" stroke-width="2"/>
+  <path d="M1050 335h-15m49 0h15m-32-13v-17m0 61v-17" stroke="#77766f" stroke-width="2"/>
+  <rect x="308" y="412" width="480" height="394" rx="9" fill="#fff" stroke="#d8d7d2" stroke-width="2"/>
+  <text x="334" y="451" fill="#171717" font-family="Arial, sans-serif" font-size="18" font-weight="700">Relationship map</text>
+  <text x="334" y="477" fill="#77766f" font-family="Arial, sans-serif" font-size="13">A visual view of customer connections</text>
+  <path d="M445 584 553 536l103 54-53 105-158-10zm108-48 70-37m33 91 65-37m-118 142 78 31m-254-98-52 43" fill="none" stroke="#b4b2ab" stroke-width="3"/>
+  <circle cx="445" cy="584" r="30" fill="#f1f0ec" stroke="#171717" stroke-width="3"/>
+  <circle cx="553" cy="536" r="25" fill="#fff" stroke="#77766f" stroke-width="3"/>
+  <circle cx="656" cy="590" r="32" fill="#f1f0ec" stroke="#171717" stroke-width="3"/>
+  <circle cx="603" cy="695" r="27" fill="#fff" stroke="#77766f" stroke-width="3"/>
+  <circle cx="445" cy="685" r="22" fill="#fff" stroke="#77766f" stroke-width="3"/>
+  <circle cx="623" cy="499" r="18" fill="#f1f0ec" stroke="#77766f" stroke-width="3"/>
+  <circle cx="722" cy="553" r="18" fill="#fff" stroke="#77766f" stroke-width="3"/>
+  <circle cx="681" cy="726" r="18" fill="#f1f0ec" stroke="#77766f" stroke-width="3"/>
+  <circle cx="371" cy="728" r="16" fill="#f1f0ec" stroke="#77766f" stroke-width="3"/>
+  <rect x="807" y="412" width="305" height="394" rx="9" fill="#fff" stroke="#d8d7d2" stroke-width="2"/>
+  <text x="833" y="451" fill="#171717" font-family="Arial, sans-serif" font-size="18" font-weight="700">Recent customers</text>
+  <text x="833" y="478" fill="#77766f" font-family="Arial, sans-serif" font-size="13">CUSTOMER DIRECTORY</text>
+  <path d="M833 499h253" stroke="#e6e5e0" stroke-width="2"/>
+  <circle cx="851" cy="538" r="15" fill="#d8d7d2"/>
+  <text x="879" y="536" fill="#171717" font-family="Arial, sans-serif" font-size="14" font-weight="700">Customer profile</text>
+  <text x="879" y="556" fill="#77766f" font-family="Arial, sans-serif" font-size="12">Contact details</text>
+  <path d="M833 580h253" stroke="#e6e5e0" stroke-width="2"/>
+  <circle cx="851" cy="619" r="15" fill="#d8d7d2"/>
+  <text x="879" y="617" fill="#171717" font-family="Arial, sans-serif" font-size="14" font-weight="700">Customer profile</text>
+  <text x="879" y="637" fill="#77766f" font-family="Arial, sans-serif" font-size="12">Contact details</text>
+  <path d="M833 661h253" stroke="#e6e5e0" stroke-width="2"/>
+  <circle cx="851" cy="700" r="15" fill="#d8d7d2"/>
+  <text x="879" y="698" fill="#171717" font-family="Arial, sans-serif" font-size="14" font-weight="700">Customer profile</text>
+  <text x="879" y="718" fill="#77766f" font-family="Arial, sans-serif" font-size="12">Contact details</text>
+  <path d="M833 742h253" stroke="#e6e5e0" stroke-width="2"/>
+  <text x="833" y="778" fill="#77766f" font-family="Arial, sans-serif" font-size="13" letter-spacing="1">VIEW ALL CUSTOMERS</text>
+</svg>

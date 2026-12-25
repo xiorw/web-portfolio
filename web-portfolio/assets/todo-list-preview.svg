@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img">
+  <title>GoalGetter to-do list interface preview</title>
+  <rect width="1200" height="900" fill="#deddd8"/>
+  <rect x="44" y="38" width="1112" height="824" rx="20" fill="#faf9f6" stroke="#171717" stroke-width="3"/>
+  <path d="M44 112h1112" stroke="#d8d7d2" stroke-width="2"/>
+  <circle cx="80" cy="76" r="8" fill="#171717"/>
+  <circle cx="108" cy="76" r="8" fill="#9a9993"/>
+  <circle cx="136" cy="76" r="8" fill="#d0cfca"/>
+  <rect x="190" y="58" width="710" height="36" rx="18" fill="#eeede9"/>
+  <text x="218" y="82" fill="#77766f" font-family="Arial, sans-serif" font-size="16">goalgetter.app / tasks</text>
+  <rect x="44" y="113" width="242" height="749" fill="#f1f0ec"/>
+  <path d="M286 113v749" stroke="#d8d7d2" stroke-width="2"/>
+  <rect x="74" y="151" width="34" height="34" rx="8" fill="#171717"/>
+  <path d="m83 168 7 7 12-14" fill="none" stroke="#faf9f6" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/>
+  <text x="120" y="166" fill="#171717" font-family="Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="1">GOALGETTER</text>
+  <text x="78" y="240" fill="#77766f" font-family="Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="2">WORKSPACE</text>
+  <rect x="64" y="262" width="202" height="52" rx="8" fill="#171717"/>
+  <text x="92" y="295" fill="#faf9f6" font-family="Arial, sans-serif" font-size="17">My tasks</text>
+  <text x="92" y="359" fill="#55544e" font-family="Arial, sans-serif" font-size="17">Today</text>
+  <text x="92" y="411" fill="#55544e" font-family="Arial, sans-serif" font-size="17">Upcoming</text>
+  <text x="92" y="463" fill="#55544e" font-family="Arial, sans-serif" font-size="17">Completed</text>
+  <path d="M78 510h190" stroke="#d8d7d2" stroke-width="2"/>
+  <text x="78" y="552" fill="#77766f" font-family="Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="2">YOUR LISTS</text>
+  <text x="92" y="599" fill="#55544e" font-family="Arial, sans-serif" font-size="17">Personal</text>
+  <text x="92" y="651" fill="#55544e" font-family="Arial, sans-serif" font-size="17">Work</text>
+  <text x="338" y="176" fill="#77766f" font-family="Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="2">MONDAY, DECEMBER 25</text>
+  <text x="338" y="233" fill="#171717" font-family="Arial, sans-serif" font-size="43" font-weight="700">My tasks</text>
+  <text x="338" y="267" fill="#77766f" font-family="Arial, sans-serif" font-size="17">A clear space for what matters today.</text>
+  <rect x="338" y="298" width="802" height="62" rx="8" fill="#fff" stroke="#d8d7d2" stroke-width="2"/>
+  <text x="365" y="336" fill="#9a9993" font-family="Arial, sans-serif" font-size="17">Add a task to your list...</text>
+  <rect x="1060" y="307" width="62" height="44" rx="5" fill="#171717"/>
+  <path d="M1091 320v18m-9-9h18" stroke="#faf9f6" stroke-linecap="round" stroke-width="3"/>
+  <rect x="338" y="387" width="802" height="405" rx="10" fill="#fff" stroke="#d8d7d2" stroke-width="2"/>
+  <text x="370" y="430" fill="#171717" font-family="Arial, sans-serif" font-size="19" font-weight="700">Today</text>
+  <text x="1022" y="430" fill="#77766f" font-family="Arial, sans-serif" font-size="14">4 TASKS</text>
+  <path d="M370 452h738" stroke="#e6e5e0" stroke-width="2"/>
+  <circle cx="391" cy="493" r="11" fill="none" stroke="#77766f" stroke-width="2"/>
+  <text x="421" y="499" fill="#171717" font-family="Arial, sans-serif" font-size="17">Finish the portfolio layout</text>
+  <text x="1056" y="499" fill="#77766f" font-family="Arial, sans-serif" font-size="13" text-anchor="end">09:00</text>
+  <path d="M370 526h738" stroke="#e6e5e0" stroke-width="2"/>
+  <circle cx="391" cy="567" r="11" fill="#171717"/>
+  <path d="m385 567 5 5 8-10" fill="none" stroke="#faf9f6" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+  <text x="421" y="573" fill="#9a9993" font-family="Arial, sans-serif" font-size="17" text-decoration="line-through">Review project notes</text>
+  <text x="1056" y="573" fill="#9a9993" font-family="Arial, sans-serif" font-size="13" text-anchor="end">10:30</text>
+  <path d="M370 600h738" stroke="#e6e5e0" stroke-width="2"/>
+  <circle cx="391" cy="641" r="11" fill="none" stroke="#77766f" stroke-width="2"/>
+  <text x="421" y="647" fill="#171717" font-family="Arial, sans-serif" font-size="17">Prepare the weekly report</text>
+  <text x="1056" y="647" fill="#77766f" font-family="Arial, sans-serif" font-size="13" text-anchor="end">13:00</text>
+  <path d="M370 674h738" stroke="#e6e5e0" stroke-width="2"/>
+  <circle cx="391" cy="715" r="11" fill="none" stroke="#77766f" stroke-width="2"/>
+  <text x="421" y="721" fill="#171717" font-family="Arial, sans-serif" font-size="17">Organize design references</text>
+  <text x="1056" y="721" fill="#77766f" font-family="Arial, sans-serif" font-size="13" text-anchor="end">15:30</text>
+  <text x="338" y="827" fill="#77766f" font-family="Arial, sans-serif" font-size="13" letter-spacing="1">SMALL STEPS, DONE CONSISTENTLY.</text>
+</svg>
